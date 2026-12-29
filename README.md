@@ -15,7 +15,7 @@ Sistem panel surya off-grid untuk lampu jalan (PJU), stop kontak USB, dan invert
 - Urutan melepas SCC: putus PV dulu, baru baterai. Memasang: baterai dulu, baru PV.
 
 ## Komponen
-Code yang di gunakan di esp32 bisa dilihat di main.cpp
+**Code yang di gunakan di esp32 bisa dilihat di main.cpp**
 | Bagian | Keterangan |
 |---|---|
 | Panel surya | 200 Wp |
