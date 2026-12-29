@@ -1,6 +1,6 @@
-# PLTS Off-Grid, Smart PJU & Cuaca
+# PLTS Off-Grid, Smart Gazebo & Cuaca
 
-Sistem panel surya off-grid untuk lampu jalan (PJU), stop kontak USB, dan inverter, dengan pemantauan lewat web. Unesa Smart Sustainability Campus, Surabaya.
+Sistem panel surya off-grid untuk Smart Gazebo, stop kontak USB, dan inverter, dengan pemantauan lewat web. Unesa Smart Sustainability Campus, Surabaya.
 
 **Dashboard:** https://ussc.plts.raraja.web.id/
 
