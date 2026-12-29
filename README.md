@@ -8,11 +8,11 @@ Sistem panel surya off-grid untuk lampu jalan (PJU), stop kontak USB, dan invert
 
 ## Keselamatan lebih dulu
 
+- **Urutan melepas SCC: putus PV dulu, baru baterai. Memasang: baterai dulu, baru PV.**
 - Baterai LiFePO4 bisa mengeluarkan arus sangat besar. Matikan baterai sebelum menyentuh kabel.
 - Keluaran inverter adalah listrik AC tegangan tinggi. Matikan inverter sebelum membuka sambungannya.
 - Jangan pakai alat atau perhiasan logam yang bisa menghubungkan kutub baterai.
 - Setelan SCC harus **LiFePO4**, equalisasi mati. Cocokkan dengan datasheet baterai.
-- **Urutan melepas SCC: putus PV dulu, baru baterai. Memasang: baterai dulu, baru PV.**
 
 ## Komponen
 **Code yang di gunakan di esp32 bisa dilihat di main.cpp**
