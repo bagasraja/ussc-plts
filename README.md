@@ -13,6 +13,7 @@ Sistem panel surya off-grid untuk Smart Gazebo, stop kontak USB, dan inverter, d
 - Keluaran inverter adalah listrik AC tegangan tinggi. Matikan inverter sebelum membuka sambungannya.
 - Jangan pakai alat atau perhiasan logam yang bisa menghubungkan kutub baterai.
 - Setelan SCC harus **LiFePO4**, equalisasi mati. Cocokkan dengan datasheet baterai.
+- Daya pada saat inverter dan USB Port standby dan idle sekitar 10W *±* termasuk daya untuk esp32 dan sensor lainnya
 
 ## Komponen
 **Code yang di gunakan di esp32 bisa dilihat di main.cpp**
