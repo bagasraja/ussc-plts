@@ -8,7 +8,7 @@ Sistem panel surya off-grid untuk lampu jalan (PJU), stop kontak USB, dan invert
 
 ## Keselamatan lebih dulu
 
-- Baterai LiFePO4 bisa mengeluarkan arus sangat besar. Lepas sekring baterai sebelum menyentuh kabel.
+- Baterai LiFePO4 bisa mengeluarkan arus sangat besar. Matikan baterai sebelum menyentuh kabel.
 - Keluaran inverter adalah listrik AC tegangan tinggi. Matikan inverter sebelum membuka sambungannya.
 - Jangan pakai alat atau perhiasan logam yang bisa menghubungkan kutub baterai.
 - Setelan SCC harus **LiFePO4**, equalisasi mati. Cocokkan dengan datasheet baterai.
@@ -19,11 +19,11 @@ Sistem panel surya off-grid untuk lampu jalan (PJU), stop kontak USB, dan invert
 | Bagian | Keterangan |
 |---|---|
 | Panel surya | 200 Wp |
-| Baterai | LiFePO4 4S (12,8 V), 45 Ah |
+| Baterai | LiFePO4 (12,8 V), 45 Ah |
 | Kontroler | ESP32 |
-| Sensor | INA226 (alamat 0x40) + shunt 50 A, low-side di jalur negatif baterai |
+| Sensor | INA226 + shunt 50 A, low-side di jalur negatif baterai |
 | Lampu PJU | Diredupkan MOSFET (PWM) |
-| Relay 2 kanal | USB charger dan inverter |
+| Relay 2 kanal yang digunakan | USB charger dan inverter |
 
 ## Sambungan pin ESP32
 
@@ -85,7 +85,7 @@ Isi repo:
 - `CNAME` — domain (DNS di Cloudflare, CNAME ke GitHub Pages)
 - `src/main.cpp` — firmware ESP32
 
-Firmware memakai PlatformIO/Arduino dengan **core ESP32 3.x**, library `INA226_WE` dan `PubSubClient`.
+Firmware memakai PlatformIO/Arduino dengan **core ESP32 **, library `INA226_WE` dan `PubSubClient`.
 
 Password **sengaja tidak disimpan di repo**. Sebelum upload, isi di `src/main.cpp`: `MAC_PASSWORD`, `EAP_IDENTITY`, `EAP_USERNAME`, `EAP_PASSWORD`, dan `CMD_SECRET` (minimal 8 karakter). `VPS_API_KEY` hanya perlu jika `VPS_INGEST_ENABLE` diaktifkan. Jangan commit isinya.
 
