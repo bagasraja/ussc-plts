@@ -3,8 +3,8 @@
 Sistem panel surya off-grid untuk Smart Gazebo, stop kontak USB, dan inverter, dengan pemantauan lewat web. Unesa Smart Sustainability Campus, Surabaya.
 
 **Dashboard:** https://ussc.plts.raraja.web.id/
-**Link Dokumentasi Google Drive:** 
-**Link Dokumentasi Video:** 
+**Link Dokumentasi Google Drive:**  
+**Link Dokumentasi Video:** https://youtube.com/shorts/Ul_SIO0HM7o
 
 > Panduan ini untuk siapa pun yang melakukan perawatan. Kontak penanggung jawab: **Direktorat Unesa Smart Sustainability Campus**
 
