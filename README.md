@@ -4,7 +4,7 @@ Sistem panel surya off-grid untuk lampu jalan (PJU), stop kontak USB, dan invert
 
 **Dashboard:** https://ussc.plts.raraja.web.id/
 
-> Panduan ini untuk siapa pun yang melakukan perawatan. Kontak penanggung jawab: **(isi nama dan nomor di sini)**
+> Panduan ini untuk siapa pun yang melakukan perawatan. Kontak penanggung jawab: **Direktorat Unesa Smart Sustainability Campus**
 
 ## Keselamatan lebih dulu
 
