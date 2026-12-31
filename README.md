@@ -18,7 +18,6 @@ Mohon membaca bagian ini sebelum melakukan pekerjaan apa pun.
 - Baterai LiFePO4 dapat mengeluarkan arus yang sangat besar. Putuskan sambungan baterai sebelum menyentuh kabel.
 - Keluaran inverter merupakan listrik AC bertegangan tinggi. Matikan inverter sebelum membuka sambungannya.
 - Hindari penggunaan alat atau perhiasan logam yang dapat menghubungkan kedua kutub baterai.
-- SCC yang terpasang (PWM) hanya memiliki profil aki timbal. Gunakan jenis **b01** dengan tegangan float **13,8 V**, dan jangan memilih b03. Disarankan menggantinya dengan SCC yang mendukung LiFePO4.
 - Konsumsi daya saat inverter dan port USB dalam keadaan siaga, termasuk ESP32 dan sensor, sekitar **±10 W**.
 
 ## Komponen
