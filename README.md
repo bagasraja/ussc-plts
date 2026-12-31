@@ -4,9 +4,9 @@ Sistem panel surya off-grid untuk Smart Gazebo, stop kontak USB, dan inverter, d
 
 **Dashboard:** https://ussc.plts.raraja.web.id/
 
-**Link Dokumentasi Google Drive:** https://drive.google.com/drive/folders/1Bcvqg-_7uC889258Mgybkc7AixI2M2T4?usp=sharing
+**Link Dokumentasi Google Drive:** 
 
-**Link Dokumentasi Video:** https://youtube.com/shorts/Ul_SIO0HM7o
+**Link Dokumentasi Video:** 
 
 > Panduan ini untuk siapa pun yang melakukan perawatan. Kontak penanggung jawab: **Direktorat Unesa Smart Sustainability Campus**
 
